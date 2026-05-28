@@ -1,0 +1,64 @@
+.break-advice {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.break-card {
+  background: linear-gradient(135deg, #FF9800, #F57C00);
+  border-radius: 16px;
+  padding: 24px 20px;
+  color: white;
+  text-align: center;
+  width: 100%;
+  max-width: 340px;
+  box-shadow: 0 4px 15px rgba(255, 152, 0, 0.3);
+}
+
+.break-icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.break-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.break-timer {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 12px;
+}
+
+.break-advice-text {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  opacity: 0.9;
+}
+
+.break-tip {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-bottom: 16px;
+}
+
+.skip-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+
+.skip-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+}

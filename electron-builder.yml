@@ -1,0 +1,10 @@
+appId: com.sitting-reminder.app
+productName: 久坐提醒
+directories:
+  buildResources: resources
+files:
+  - out/**/*
+win:
+  target: dir
+  icon: resources/icon.ico
+  signAndEditExecutable: false

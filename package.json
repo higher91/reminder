@@ -1,0 +1,25 @@
+{
+  "name": "sitting-reminder",
+  "version": "1.0.0",
+  "description": "久坐提醒桌面应用",
+  "main": "./out/main/index.js",
+  "author": "",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "electron-store": "^8.1.0"
+  },
+  "devDependencies": {
+    "electron": "^28.1.0",
+    "electron-vite": "^2.1.0",
+    "electron-builder": "^24.13.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.0"
+  }
+}
